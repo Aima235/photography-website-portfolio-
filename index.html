@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography Portfolio</title>
+  
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/685/685655.png" 
+         alt="Photography Logo" 
+         class="logo">
+
+    <h1>My Photography Portfolio</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#photography">Photography</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Capturing Nature’s Beauty</h2>
+      <p>From mountains to oceans, my lens freezes the magic of every scenery.</p>
+      <a href="#about" class="btn">Explore My Story</a>
+    </div>
+  </section>
+
+  <!-- Slider -->
+  <section class="slider">
+    <h2>Featured Sceneries</h2>
+    <div class="slider-container">
+      <div class="slide active">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200" alt="Mountain Lake">
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200" alt="Ocean Sunset">
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200" alt="Forest Path">
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200" alt="Snow Mountains">
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Photography Gallery</h2>
+    <div class="gallery">
+        <figure>
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="Mountain View">
+            <figcaption>Majestic mountains</figcaption>
+        </figure>
+        <figure>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60" alt="Ocean View">
+            <figcaption>Ocean’s serenity</figcaption>
+        </figure>
+        <figure>
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=60" alt="Forest Path">
+            <figcaption>Forest walk</figcaption>
+        </figure>
+        <figure>
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=60" alt="Desert">
+            <figcaption>Golden desert</figcaption>
+        </figure>
+        <figure>
+            <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=800&q=60" alt="City Lights">
+            <figcaption>City lights</figcaption>
+        </figure>
+        <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Lake Reflection">
+            <figcaption>Lake reflection</figcaption>
+        </figure>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About the Photographer</h2>
+    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=500" alt="Photographer">
+    <p>
+      Welcome to my photography portfolio! I am a passionate landscape and nature photographer who believes every
+      picture tells a story. Over the years, I have traveled across valleys, mountains, deserts, and oceans, capturing
+      breathtaking moments through my lens. Photography, for me, is not just an art – it is a way of freezing emotions,
+      colors, and memories in a single frame.  
+      <br><br>
+      My journey began with a simple camera and a deep love for sunsets, but it quickly grew into a professional pursuit.
+      Today, my work spans scenic landscapes, wildlife, and portraits, aiming to inspire people to see the beauty around
+      them. I believe in the magic of natural light, patience, and storytelling through visuals.  
+      <br><br>
+      When I am not holding my camera, I am learning, teaching, or exploring hidden trails. Through this portfolio, I
+      invite you to step into my world and experience the stories behind each picture.
+    </p>
+  </section>
+
+  <!-- Photography Section -->
+  <section id="photography" class="photography">
+    <h2>My Photography Work</h2>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Mountains">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="Beach">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800" alt="Lake">
+      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800" alt="Forest">
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your Name" required>
+      
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your Email" required>
+      
+      <label for="message">Message:</label>
+      <textarea id="message" rows="5" placeholder="Write your message..."></textarea>
+      
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Quote -->
+  <blockquote>
+    "Every photograph is a return ticket to a moment otherwise gone."
+  </blockquote>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Photography Portfolio</p>
+    <div class="social">
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <!-- Slider Script -->
+  <script>
+    let slides = document.querySelectorAll(".slide");
+    let index = 0;
+    function showSlide(i) {
+      slides.forEach(slide => slide.classList.remove("active"));
+      slides[i].classList.add("active");
+    }
+    setInterval(() => {
+      index = (index + 1) % slides.length;
+      showSlide(index);
+    }, 4000);
+  </script>
+
+</body>
+</html>
